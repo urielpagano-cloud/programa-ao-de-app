@@ -1,0 +1,1 @@
+print ("algumas pessoas amam o poder, outras tem o poder de amar")
